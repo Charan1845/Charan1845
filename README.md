@@ -25,7 +25,7 @@ Approach:  Fewer projects, finished properly
 
 - 📊 I build **data-driven web applications** — mostly turning unstructured public datasets into interfaces people can explore and make decisions with.
 - 🎙️ Latest work is **voice + MCP**: an Alexa+ add-on that guides families through engineering admissions using official cutoff data.
-- 🗺️ Earlier work is **geospatial**: mapping drought risk across Telangana and healthcare capacity across India.
+- 🗺️ I love **geospatial** work: a real 3D map of places to stay in Hyderabad, drought risk across Telangana, healthcare capacity across India.
 - 🧠 Currently going deeper on **DSA** and **system design**.
 - 🎯 Focused on shipping fewer, more complete projects rather than many partial ones.
 
@@ -36,6 +36,26 @@ Approach:  Fewer projects, finished properly
 <sub>Each project opens to the problem it solves, how it was approached, and how it was checked.</sub>
 
 <br>
+
+### 🏙️ [House View](https://github.com/Charan1845/house-view) &nbsp;·&nbsp; <sub>1,005 places · 230 localities · real road commute times · 3D map</sub>
+
+> *A real, interactive 3D map of flats, hostels and PGs across Hyderabad, with a "find my area" ranking for your office and budget*
+
+`Python` · `Streamlit (Components v2)` · `deck.gl` · `MapLibre GL` · `OpenStreetMap / Overpass` · `OSRM` · `GitHub Actions`
+
+<details>
+<summary><b>How it works</b></summary>
+
+<br>
+
+- **Problem** — Moving to Hyderabad for work, people pick an area from word of mouth: rent, commute and nearby facilities live on different sites, and none of them shows the city as a whole.
+- **Approach** — A data pipeline combines a public rent dataset, OpenStreetMap hostels, PGs and amenities (metro, hospitals, colleges, IT offices) and geocoding, keeps only places inside the Outer Ring Road, and scores each locality's liveability.
+- **Experience** — The map *is* the interface: 3D buildings, rent shown as columns, a single editable sentence instead of a sidebar ("Show me 2BHK flats under 30k near my office"), callouts pinned to the map, and light and dark themes.
+- **Find my area** — Ranks localities by 40% real drive time (OSRM), 25% availability, 20% affordability and 15% liveability, and explains each pick. Data refreshes weekly through GitHub Actions.
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ### 🎓 [AdmitPath](https://github.com/Charan1845/admitpath) &nbsp;·&nbsp; <sub>33,560 official cutoffs · 15 MCP tools · 48 tests · ~10–40 ms per answer</sub>
 
