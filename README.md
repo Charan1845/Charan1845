@@ -1,52 +1,38 @@
-# Hi, I'm Charan
+### Hey, I'm Charan
 
-I'm a developer based in Hyderabad. I build tools around messy real-world data — backend APIs, AI/MCP servers, computer vision apps, and analytics dashboards — and I like testing where they actually break.
-
-Currently focusing on **DSA**, **system design**, and shipping fewer projects finished properly.
+Software developer from Hyderabad. I enjoy building practical apps around real-world problems — from AI tools and backend systems to computer vision and data products. I care a lot about making things actually work under edge cases, not just look good in a demo.
 
 ---
 
-### Selected Projects
+### Things I've Built
 
-**[AdmitPath](https://github.com/Charan1845/admitpath)** · `Python` · `MCP` · `Starlette` · `SQLite` · `pytest`  
-An Alexa+ MCP server that helps families navigate engineering admissions using 33,560 official JoSAA cutoffs (2023–2025) and TG EAPCET 2025 ranks across 165 Telangana colleges. Runs 15 typed tools over Streamable HTTP in ~10–40 ms per query, with 48 tests covering quotas, categories, and spoken college aliases.
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[AdmitPath](https://github.com/Charan1845/admitpath)** | Alexa+ MCP server helping students & parents navigate JoSAA and TG EAPCET engineering admissions using official cutoff data | Python, MCP, Starlette, SQLite |
+| **[LEKHA](https://github.com/Charan1845/lekha)** | Automated settlement reconciliation for Razorpay merchants — deterministic matching in Python with Llama 3.2 for exception notes | Python, Ollama, JavaScript |
+| **[DevGear](https://github.com/Charan1845/ecommerce-website)** ([demo](https://devgear.onrender.com)) | Full-stack e-commerce app with atomic PostgreSQL checkout so concurrent orders can't oversell the last item | Node.js, Express, PostgreSQL |
+| **[Crowdcast](https://github.com/Charan1845/crowdcast)** ([demo](https://crowdcast-charan.streamlit.app)) | Hybrid people-counting app combining EfficientDet for small groups and CSRNet for dense crowds, tuned to run on CPU | Python, TensorFlow, Streamlit |
+| **[Zippto Night Owl](https://github.com/Charan1845/zippto-night-owl)** | Unit economics and A/B experiment analysis for midnight delivery across 4 Indian cities (340k+ orders) | Python, MySQL, Streamlit |
+| **[Hydro Vision](https://github.com/Charan1845/hydro-vision)** | Interactive drought-risk map combining rainfall and dam storage across all 33 Telangana districts | Python, GeoPandas, Plotly |
 
-**[LEKHA](https://github.com/Charan1845/lekha)** · `Python` · `Ollama (Llama 3.2)` · `JavaScript` · `pytest`  
-Settlement reconciliation engine for Razorpay merchants. After testing an LLM on order-to-bank matching (0/9) vs. deterministic Python (3/3), I kept all math in zero-dependency code and used the LLM only to explain unresolved lines. Graded against a sealed answer key: 93.1% match rate, 0 false positives, 127 tests with Python/JS parity checks.
-
-**[DevGear](https://github.com/Charan1845/ecommerce-website)** ([live demo](https://devgear.onrender.com)) · `Node.js` · `Express` · `PostgreSQL` · `REST`  
-Full-stack demo store built around stock-safe checkout: inventory checks and decrements happen atomically in a single SQL statement inside a transaction so two concurrent buyers racing for the last item can't oversell. 149 tests covering concurrency, auth, rate limiting, and payment verification; deployed on Render + Neon.
-
-**[Crowdcast](https://github.com/Charan1845/crowdcast)** ([live demo](https://crowdcast-charan.streamlit.app)) · `Python` · `TensorFlow` · `EfficientDet` · `Streamlit`  
-People-counting app that automatically routes small groups to tiled EfficientDet-Lite4 and dense crowds to CSRNet (VGG-16 transfer learning). Cut MAE on everyday group photos from 6.52 to 3.43, and reduced peak memory from 3.5 GB to 1.24 GB (~1 s inference on CPU) so it runs on free hosting.
-
-**[Zippto Night Owl](https://github.com/Charan1845/zippto-night-owl)** · `Python` · `MySQL` · `Streamlit`  
-Unit economics and randomised free-delivery experiment analysis for midnight deliveries across 4 Indian cities (16 weeks, 340k+ order rows), packaged with a CFO memo, executive report, and interactive BI dashboard.
+Also built **[Age & Gender Recognition](https://github.com/Charan1845/Age-and-Gender-Recognition)** (YuNet + MobileNetV2 in Flask) and **[PulseScore](https://github.com/Charan1845/healthcare-analytics-dashboard)** (India healthcare analytics dashboard for my Infosys Springboard internship).
 
 ---
 
-### Earlier Work
+### What I'm Working On
 
-- **[Age & Gender Recognition](https://github.com/Charan1845/Age-and-Gender-Recognition)** — YuNet face detection (chosen for CPU latency) + fine-tuned MobileNetV2, served via Flask with browser camera capture (`getUserMedia`).
-- **[Hydro Vision](https://github.com/Charan1845/hydro-vision)** — Drought index combining monsoon rainfall and reservoir storage across all 33 Telangana districts (`GeoPandas`, `Plotly`, `Streamlit`).
-- **[PulseScore](https://github.com/Charan1845/healthcare-analytics-dashboard)** — Healthcare infrastructure and emergency readiness dashboard across India; built as my Infosys Springboard capstone.
-
----
-
-### Experience
-
-**Infosys Springboard — Virtual Internship 6.0**  
-Applied software development intern (mentored by Mousami Shrivastava). Built the PulseScore healthcare operations analytics dashboard covering data cleaning, metric design, and interactive visualisation.
+- Strengthening fundamentals in **DSA** and **system design**
+- Building **MCP servers** and data-grounded AI tooling
+- Writing better tests, CI pipelines, and production-ready backends
 
 ---
 
-### Tools I Work With
+### Stack
 
-- **Languages:** Python, JavaScript, SQL, Java, C
-- **Backend & Data:** Node.js, Express, Flask, Starlette, PostgreSQL, MySQL, SQLite, Pandas, GeoPandas
-- **ML & AI:** TensorFlow/Keras, OpenCV, MCP, Ollama
-- **Testing & Deployment:** pytest, GitHub Actions, Streamlit, Render, Neon
+`Python` · `JavaScript` · `SQL` · `Java` · `C`  
+`Node.js` · `Express` · `Flask` · `Starlette` · `PostgreSQL` · `MySQL` · `SQLite`  
+`TensorFlow` · `OpenCV` · `Pandas` · `GeoPandas` · `Streamlit` · `pytest` · `GitHub Actions`
 
 ---
 
-[All repositories](https://github.com/Charan1845?tab=repositories) · [DevGear live](https://devgear.onrender.com) · [Crowdcast live](https://crowdcast-charan.streamlit.app)
+[Repositories](https://github.com/Charan1845?tab=repositories) · [DevGear](https://devgear.onrender.com) · [Crowdcast](https://crowdcast-charan.streamlit.app)
